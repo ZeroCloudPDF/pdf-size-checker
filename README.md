@@ -10,7 +10,7 @@ It reads the file on your own computer and makes no network calls.
 pip install pdf-size-checker
 ```
 
-You need Python 3.9 or newer. It has no other dependencies.
+You need Python 3.9 or newer. It has no other dependencies. The package is on [PyPI](https://pypi.org/project/pdf-size-checker/).
 
 ## Use
 
